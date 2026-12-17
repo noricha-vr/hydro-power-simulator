@@ -12,6 +12,8 @@
 
 ### Security
 
+- 開発依存の Vite を 8.3.7 に更新しました（GHSA-p4f5-76q4-ffq7）。
+
 - SvelteKit 3 への更新で、cookie の固定（0.7.2）を外しました（SvelteKit 3 は cookie 2 系を必要とするため。SvelteKit の Dependabot アラート 2 件も解消します）。
 
 - 開発用ツール（miniflare）が固定している undici を override で 7.30.1 に上げました（Dependabot アラート対応。配信物には含まれません）。
